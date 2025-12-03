@@ -1,0 +1,1315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guia completo sobre o Código de Trânsito Brasileiro (CTB) - Legislação, infrações, multas e educação para o trânsito">
+    <meta name="keywords" content="trânsito brasileiro, CTB, código de trânsito, multas, infrações, legislação">
+    <title>Trânsito Brasileiro - Guia Completo do CTB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e40af;
+            --primary-light: #3b82f6;
+            --accent: #f59e0b;
+            --accent-light: #fbbf24;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --border-color: #e5e7eb;
+            --success: #10b981;
+            --warning: #f97316;
+            --danger: #ef4444;
+            --color-green: #059669;
+            --color-blue: #0369a1;
+            --color-purple: #7c3aed;
+            --color-pink: #ec4899;
+            --color-orange: #ea580c;
+        }
+
+        body {
+            font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header */
+        .header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            border-bottom: 3px solid var(--primary);
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.98) 0%, rgba(59, 130, 246, 0.98) 100%);
+            color: white;
+        }
+
+        .navbar {
+            padding: 1rem 0;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: white;
+            font-weight: 700;
+        }
+
+        .logo-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            border-radius: 0.5rem;
+            background: linear-gradient(135deg, var(--color-orange) 0%, var(--accent) 100%);
+            color: white;
+            font-weight: 700;
+            font-size: 1.25rem;
+            box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+        }
+
+        .logo-text {
+            display: none;
+            font-size: 1.125rem;
+        }
+
+        @media (min-width: 640px) {
+            .logo-text {
+                display: inline;
+            }
+        }
+
+        .nav-menu {
+            display: none;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .nav-menu {
+                display: flex;
+            }
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.3s;
+            padding: 0.5rem 1rem;
+            border-radius: 0.375rem;
+        }
+
+        .nav-menu a:hover {
+            color: white;
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.15) 0%, rgba(245, 158, 11, 0.15) 100%, rgba(236, 72, 153, 0.1) 100%);
+        }
+
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .hero .container {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .hero-text h1 {
+            font-size: 2.25rem;
+            line-height: 1.2;
+            margin: 1rem 0;
+            color: var(--primary);
+        }
+
+        @media (min-width: 640px) {
+            .hero-text h1 {
+                font-size: 3rem;
+            }
+        }
+
+        .hero-text p {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.2) 0%, rgba(245, 158, 11, 0.2) 100%);
+            color: var(--primary);
+            padding: 0.5rem 1rem;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid var(--primary);
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .hero-buttons {
+                flex-direction: row;
+            }
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(30, 64, 175, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+        }
+
+        .btn-outline-light {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-outline-light:hover {
+            background-color: white;
+            color: var(--primary);
+        }
+
+        .hero-image img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.15);
+        }
+
+        /* About Section */
+        .about {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, rgba(5, 150, 105, 0.08) 0%, rgba(3, 105, 161, 0.08) 100%);
+        }
+
+        .about h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.125rem;
+            max-width: 48rem;
+            margin: 0 auto 3rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 0.75rem;
+            padding: 2rem;
+            transition: all 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+            transform: translateY(-4px);
+            border-color: var(--primary);
+        }
+
+        .card:nth-child(1) {
+            border-top: 4px solid var(--color-green);
+        }
+
+        .card:nth-child(2) {
+            border-top: 4px solid var(--color-blue);
+        }
+
+        .card:nth-child(3) {
+            border-top: 4px solid var(--color-purple);
+        }
+
+        .card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .card p {
+            color: var(--text-light);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .about-content img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .about-text ul {
+            list-style: none;
+        }
+
+        .about-text li {
+            margin-bottom: 1rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-light);
+        }
+
+        .about-text li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: var(--color-green);
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Infractions Section */
+        .infractions {
+            padding: 4rem 0;
+        }
+
+        .infractions h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .infractions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+
+        .infraction-card {
+            border: 2px solid var(--border-color);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            background-color: white;
+            transition: all 0.3s;
+        }
+
+        .infraction-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+        }
+
+        .infraction-card.leve {
+            border-color: #d1fae5;
+            background: linear-gradient(135deg, #f0fdf4 0%, white 100%);
+            border-left: 5px solid var(--color-green);
+        }
+
+        .infraction-card.media {
+            border-color: #fef3c7;
+            background: linear-gradient(135deg, #fffbeb 0%, white 100%);
+            border-left: 5px solid var(--color-orange);
+        }
+
+        .infraction-card.grave {
+            border-color: #fed7aa;
+            background: linear-gradient(135deg, #fff7ed 0%, white 100%);
+            border-left: 5px solid var(--color-pink);
+        }
+
+        .infraction-card.gravissima {
+            border-color: #fecaca;
+            background: linear-gradient(135deg, #fef2f2 0%, white 100%);
+            border-left: 5px solid var(--danger);
+        }
+
+        .badge-infraction {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 0.25rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        .infraction-card.leve .badge-infraction {
+            background-color: var(--color-green);
+            color: white;
+        }
+
+        .infraction-card.media .badge-infraction {
+            background-color: var(--color-orange);
+            color: white;
+        }
+
+        .infraction-card.grave .badge-infraction {
+            background-color: var(--color-pink);
+            color: white;
+        }
+
+        .infraction-card.gravissima .badge-infraction {
+            background-color: var(--danger);
+            color: white;
+        }
+
+        .infraction-card h4 {
+            font-size: 1.25rem;
+            margin: 0.5rem 0;
+            color: var(--primary);
+        }
+
+        .infraction-card .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .infraction-card .label {
+            font-weight: 600;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .infraction-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .infraction-card li {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+        }
+
+        .infraction-card li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+        }
+
+        .points-system {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(245, 158, 11, 0.1) 100%);
+            border: 2px solid var(--primary);
+            border-radius: 0.75rem;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        .points-system h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .points-system p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .points-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+        }
+
+        .point-item {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            text-align: center;
+            border: 2px solid var(--border-color);
+            transition: all 0.3s;
+        }
+
+        .point-item:hover {
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        .point-number {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 auto 0.5rem;
+            box-shadow: 0 4px 12px rgba(30, 64, 175, 0.3);
+        }
+
+        .point-item p {
+            font-size: 0.875rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Penalties Section */
+        .penalties {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.08) 0%, rgba(236, 72, 153, 0.08) 100%);
+        }
+
+        .penalties h2 {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .penalties-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .penalty-card {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 0.75rem;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .penalty-card:hover {
+            box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.15);
+            transform: translateY(-6px);
+            border-color: var(--primary);
+        }
+
+        .penalty-card:nth-child(1) {
+            border-left: 5px solid var(--color-green);
+        }
+
+        .penalty-card:nth-child(2) {
+            border-left: 5px solid var(--color-blue);
+        }
+
+        .penalty-card:nth-child(3) {
+            border-left: 5px solid var(--color-purple);
+        }
+
+        .penalty-card:nth-child(4) {
+            border-left: 5px solid var(--color-pink);
+        }
+
+        .penalty-card:nth-child(5) {
+            border-left: 5px solid var(--color-orange);
+        }
+
+        .penalty-card h3 {
+            font-size: 1.125rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .penalty-card p {
+            color: var(--text-light);
+        }
+
+        /* Education Section */
+        .education {
+            padding: 4rem 0;
+        }
+
+        .education-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .education-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .education-content img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .education-text h2 {
+            font-size: 1.875rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .education-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .education-cards {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .edu-card {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .edu-card:nth-child(1) {
+            border-top: 4px solid var(--color-green);
+        }
+
+        .edu-card:nth-child(2) {
+            border-top: 4px solid var(--color-blue);
+        }
+
+        .edu-card:nth-child(3) {
+            border-top: 4px solid var(--color-purple);
+        }
+
+        .edu-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .edu-card h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .edu-card p {
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        /* Safe Driving Section */
+        .safe-driving {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, rgba(234, 88, 12, 0.08) 0%, rgba(245, 158, 11, 0.08) 100%);
+        }
+
+        .safe-driving-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .safe-driving-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .safe-driving-text h2 {
+            font-size: 1.875rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .safe-driving-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .safety-tips {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .tip {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            border-left: 5px solid var(--primary);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .tip:nth-child(1) {
+            border-left-color: var(--color-green);
+        }
+
+        .tip:nth-child(2) {
+            border-left-color: var(--color-blue);
+        }
+
+        .tip:nth-child(3) {
+            border-left-color: var(--color-pink);
+        }
+
+        .tip:nth-child(4) {
+            border-left-color: var(--color-orange);
+        }
+
+        .tip:hover {
+            transform: translateX(4px);
+            box-shadow: 0 8px 20px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .tip h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .tip p {
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        .safe-driving-content img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Legislation Section */
+        .legislation {
+            padding: 4rem 0;
+        }
+
+        .legislation-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        @media (min-width: 1024px) {
+            .legislation-content {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .legislation-content img {
+            width: 100%;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .legislation-text h2 {
+            font-size: 1.875rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .legislation-text p {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .legislation-card {
+            background: linear-gradient(135deg, white 0%, rgba(249, 250, 251, 0.5) 100%);
+            border: 2px solid var(--border-color);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--primary);
+        }
+
+        .legislation-card h3 {
+            font-size: 1.125rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        .legislation-card ul {
+            list-style: none;
+        }
+
+        .legislation-card li {
+            padding: 0.5rem 0;
+            color: var(--text-light);
+            font-size: 0.875rem;
+        }
+
+        .legislation-card li strong {
+            color: var(--primary);
+        }
+
+        .legislation-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .legislation-buttons {
+                flex-direction: row;
+            }
+        }
+
+        /* CTA Section */
+        .cta {
+            padding: 4rem 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 50%, var(--color-blue) 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .cta p {
+            font-size: 1.125rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        @media (min-width: 640px) {
+            .cta-buttons {
+                flex-direction: row;
+            }
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+            color: #d1d5db;
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            color: white;
+            margin-bottom: 1rem;
+            font-size: 1.125rem;
+        }
+
+        .footer-section p {
+            font-size: 0.875rem;
+            color: #9ca3af;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: #9ca3af;
+            text-decoration: none;
+            font-size: 0.875rem;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-author {
+            background: linear-gradient(135deg, rgba(30, 64, 175, 0.15) 0%, rgba(245, 158, 11, 0.15) 100%);
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            margin-top: 1.5rem;
+            text-align: center;
+            border: 2px solid rgba(30, 64, 175, 0.3);
+        }
+
+        .footer-author p {
+            color: #fbbf24;
+            font-weight: 600;
+            margin: 0.25rem 0;
+            font-size: 1rem;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #374151;
+            padding-top: 2rem;
+            text-align: center;
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .about h2,
+            .infractions h2,
+            .penalties h2 {
+                font-size: 1.5rem;
+            }
+
+            .cta h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="#inicio" class="logo">
+                        <div class="logo-icon">CTB</div>
+                        <span class="logo-text">Trânsito Brasileiro</span>
+                    </a>
+                    <ul class="nav-menu">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre o CTB</a></li>
+                        <li><a href="#infracoes">Infrações</a></li>
+                        <li><a href="#educacao">Educação</a></li>
+                        <li><a href="#legislacao">Legislação</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">Lei nº 9.503/97</div>
+                    <h1>Código de Trânsito Brasileiro</h1>
+                    <p>Guia completo sobre a legislação de trânsito no Brasil. Conheça seus direitos, deveres e as regras que garantem a segurança de todos nas vias.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('sobre')">Conheça o CTB</button>
+                        <button class="btn btn-outline" onclick="scrollToSection('infracoes')">Ver Infrações</button>
+                    </div>
+                
+        </div>
+    </section>
+
+
+    <section id="sobre" class="about">
+        <div class="container">
+            <h2>O que é o Código de Trânsito Brasileiro?</h2>
+            <p class="section-subtitle">O CTB é a legislação que regulamenta o trânsito em todo território nacional, estabelecendo direitos, deveres e responsabilidades de condutores, pedestres e órgãos de trânsito.</p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">⚖️</div>
+                    <h3>Legislação</h3>
+                    <p>Instituído pela Lei nº 9.503 de 23 de setembro de 1997, o CTB estabelece as normas de conduta no trânsito brasileiro.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Segurança</h3>
+                    <p>O trânsito seguro é um direito de todos e dever dos órgãos do Sistema Nacional de Trânsito, priorizando a defesa da vida.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">👥</div>
+                    <h3>Sistema Nacional</h3>
+                    <p>Composto por CONTRAN, CETRAN, órgãos executivos, Polícia Rodoviária Federal, Polícias Militares e JARI.</p>
+                </div>
+            </div>
+
+            <div class="about-content">
+                <img src="placas.jpg" alt="Sinais de trânsito brasileiros">
+                <div class="about-text">
+                    <h3>Principais Objetivos do CTB</h3>
+                    <ul>
+                        <li>Estabelecer diretrizes da Política Nacional de Trânsito, com vistas à segurança, fluidez, conforto e defesa ambiental</li>
+                        <li>Fixar padronização de critérios técnicos, financeiros e administrativos para execução das atividades de trânsito</li>
+                        <li>Estabelecer fluxo permanente de informações entre os diversos órgãos para facilitar o processo decisório</li>
+                        <li>Promover educação para o trânsito e fiscalizar o cumprimento das normas estabelecidas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="infracoes" class="infractions">
+        <div class="container">
+            <h2>Infrações e Multas de Trânsito</h2>
+            <p class="section-subtitle">As infrações são classificadas em quatro categorias conforme a gravidade, cada uma com pontuação e valores específicos.</p>
+            
+            <div class="infractions-grid">
+                <div class="infraction-card leve">
+                    <span class="badge-infraction">Leve</span>
+                    <h4>3 pontos</h4>
+                    <p class="price">R$ 88,38</p>
+                    <p class="label">Exemplos:</p>
+                    <ul>
+                        <li>Estacionar afastado da guia da calçada</li>
+                        <li>Conduzir veículo sem equipamento obrigatório</li>
+                    </ul>
+                </div>
+
+                <div class="infraction-card media">
+                    <span class="badge-infraction">Média</span>
+                    <h4>4 pontos</h4>
+                    <p class="price">R$ 130,16</p>
+                    <p class="label">Exemplos:</p>
+                    <ul>
+                        <li>Estacionar em desacordo com a regulamentação</li>
+                        <li>Transportar passageiros em compartimento de carga</li>
+                    </ul>
+                </div>
+
+                <div class="infraction-card grave">
+                    <span class="badge-infraction">Grave</span>
+                    <h4>5 pontos</h4>
+                    <p class="price">R$ 195,23</p>
+                    <p class="label">Exemplos:</p>
+                    <ul>
+                        <li>Transitar em marcha ré (exceto em manobras)</li>
+                        <li>Estacionar em local proibido</li>
+                        <li>Usar celular ao volante</li>
+                    </ul>
+                </div>
+
+                <div class="infraction-card gravissima">
+                    <span class="badge-infraction">Gravíssima</span>
+                    <h4>7 pontos</h4>
+                    <p class="price">R$ 293,47</p>
+                    <p class="label">Exemplos:</p>
+                    <ul>
+                        <li>Dirigir sob efeito de álcool</li>
+                        <li>Avançar sinal vermelho</li>
+                        <li>Ultrapassagem em local proibido</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="points-system">
+                <h3>⚠️ Sistema de Pontos na CNH</h3>
+                <p>O condutor que atingir <strong>40 pontos em 12 meses</strong> terá o direito de dirigir suspenso. A pontuação varia conforme a gravidade da infração cometida.</p>
+                <div class="points-grid">
+                    <div class="point-item">
+                        <span class="point-number">3</span>
+                        <p>Infração Leve</p>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-number">4</span>
+                        <p>Infração Média</p>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-number">5</span>
+                        <p>Infração Grave</p>
+                    </div>
+                    <div class="point-item">
+                        <span class="point-number">7</span>
+                        <p>Infração Gravíssima</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="penalties">
+        <div class="container">
+            <h2>Tipos de Penalidades</h2>
+            <p class="section-subtitle">Além das multas, o CTB estabelece outras penalidades administrativas que podem ser aplicadas aos infratores.</p>
+            
+            <div class="penalties-grid">
+                <div class="penalty-card">
+                    <h3>Advertência por escrito</h3>
+                    <p>Notificação formal sobre a infração cometida</p>
+                </div>
+                <div class="penalty-card">
+                    <h3>Multa</h3>
+                    <p>Pagamento de valor conforme gravidade da infração</p>
+                </div>
+                <div class="penalty-card">
+                    <h3>Suspensão do direito de dirigir</h3>
+                    <p>Impedimento temporário de conduzir veículos</p>
+                </div>
+                <div class="penalty-card">
+                    <h3>Apreensão do veículo</h3>
+                    <p>Recolhimento do veículo ao depósito</p>
+                </div>
+                <div class="penalty-card">
+                    <h3>Cassação da CNH</h3>
+                    <p>Perda definitiva da habilitação</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="educacao" class="education">
+        <div class="container">
+            <div class="education-content">
+                <img src="transito.jpeg" alt="Educação para o trânsito">
+                <div class="education-text">
+                    <h2>Educação para o Trânsito</h2>
+                    <p>A educação para o trânsito é um direito de todos e constitui dever prioritário para os componentes do Sistema Nacional de Trânsito.</p>
+                    
+                    <div class="education-cards">
+                        <div class="edu-card">
+                            <h4>📚 Formação de Condutores</h4>
+                            <p>Todo candidato à habilitação deve passar por processo de formação teórica e prática, incluindo conhecimento sobre legislação, direção defensiva e primeiros socorros.</p>
+                        </div>
+                        <div class="edu-card">
+                            <h4>👥 Conscientização Social</h4>
+                            <p>Campanhas educativas promovem a conscientização sobre comportamentos seguros no trânsito, respeito às leis e preservação da vida.</p>
+                        </div>
+                        <div class="edu-card">
+                            <h4>🚗 Direção Defensiva</h4>
+                            <p>Técnicas de direção preventiva que ensinam o condutor a antecipar situações de risco e agir de forma segura para evitar acidentes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="safe-driving">
+        <div class="container">
+            <div class="safe-driving-content">
+                <div class="safe-driving-text">
+                    <h2>Práticas de Direção Segura</h2>
+                    <p>A segurança no trânsito depende da responsabilidade de cada condutor. Conheça as principais práticas para uma direção segura e responsável.</p>
+                    
+                    <div class="safety-tips">
+                        <div class="tip">
+                            <h4>✓ Use sempre o cinto de segurança</h4>
+                            <p>Obrigatório para todos os ocupantes do veículo, reduz drasticamente o risco de lesões graves em acidentes.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>✓ Respeite os limites de velocidade</h4>
+                            <p>Velocidades adequadas permitem melhor controle do veículo e tempo de reação em situações de emergência.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>✓ Não dirija sob efeito de álcool</h4>
+                            <p>Dirigir alcoolizado é crime gravíssimo. A tolerância é zero: qualquer quantidade de álcool no sangue é infração.</p>
+                        </div>
+                        <div class="tip">
+                            <h4>✓ Mantenha distância segura</h4>
+                            <p>Manter distância adequada do veículo da frente permite tempo suficiente para reagir a freadas bruscas.</p>
+                        </div>
+                    </div>
+                </div>
+                <img src="seguro.jpg" alt="Direção segura">
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="legislacao" class="legislation">
+        <div class="container">
+            <div class="legislation-content">
+                <img src="guarda.png" alt="Legislação de trânsito">
+                <div class="legislation-text">
+                    <h2>Legislação e Normas</h2>
+                    <p>O Código de Trânsito Brasileiro é composto por 341 artigos divididos em 20 capítulos, além de anexos com conceitos e definições sobre sinalização.</p>
+                    
+                    <div class="legislation-card">
+                        <h3>Principais Capítulos do CTB</h3>
+                        <ul>
+                            <li><strong>I.</strong> Disposições Preliminares</li>
+                            <li><strong>II.</strong> Do Sistema Nacional de Trânsito</li>
+                            <li><strong>III.</strong> Das Normas Gerais de Circulação e Conduta</li>
+                            <li><strong>IV.</strong> Dos Pedestres e Condutores de Veículos Não Motorizados</li>
+                            <li><strong>V.</strong> Do Cidadão</li>
+                            <li><strong>XV.</strong> Das Infrações</li>
+                            <li><strong>XVI.</strong> Das Penalidades</li>
+                            <li><strong>XIX.</strong> Dos Crimes de Trânsito</li>
+                        </ul>
+                    </div>
+
+                    <div class="legislation-buttons">
+                        <a href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm" target="_blank" class="btn btn-primary">Ler CTB Completo</a>
+                        <a href="https://www.gov.br/pt-br/servicos/consultar-online-suas-infracoes-de-transito" target="_blank" class="btn btn-outline">Consultar Infrações</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section class="cta">
+        <div class="container">
+            <h2>Trânsito Seguro é Responsabilidade de Todos</h2>
+            <p>Conheça seus direitos e deveres. Respeite as leis de trânsito e contribua para um trânsito mais seguro e humano.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-secondary" onclick="scrollToSection('inicio')">Voltar ao Início</button>
+                <a href="https://www.gov.br/infraestrutura/pt-br/assuntos/transito" target="_blank" class="btn btn-outline-light">Portal Oficial</a>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <div class="logo-icon">CTB</div>
+                        <span class="logo-text">Trânsito Brasileiro</span>
+                    </div>
+                    <p>Guia completo sobre o Código de Trânsito Brasileiro. Informações educativas sobre legislação, infrações e segurança no trânsito.</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Links Úteis</h4>
+                    <ul>
+                        <li><a href="https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm" target="_blank">Lei nº 9.503/97 - CTB</a></li>
+                        <li><a href="https://www.gov.br/infraestrutura/pt-br/assuntos/transito" target="_blank">Portal do Governo</a></li>
+                        <li><a href="https://www.gov.br/pt-br/servicos/consultar-online-suas-infracoes-de-transito" target="_blank">Consultar Infrações</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Informações</h4>
+                    <p>Este site é um guia educativo e informativo sobre o Código de Trânsito Brasileiro.</p>
+                    <p>Para informações oficiais, consulte sempre os órgãos competentes como CONTRAN, DENATRAN e DETRAN do seu estado.</p>
+                </div>
+            </div>
+
+            <div class="footer-author">
+                <p>Desenvolvido por: Eloá Lopes</p>
+                <p>2025 - IFC Campus Fraiburgo</p>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Trânsito Brasileiro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
